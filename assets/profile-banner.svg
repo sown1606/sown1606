@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Son Pham</title>
+  <desc id="desc">Full Stack, Applied AI and Mobile Engineering. From product idea to working software.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101e34"/>
+      <stop offset="1" stop-color="#142d40"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#a7c9d6" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+  <rect x="55" y="55" width="38" height="5" rx="2.5" fill="#79dfbf"/>
+  <text x="56" y="125" fill="#f5f9fd" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1">SON PHAM</text>
+  <text x="58" y="170" fill="#b7cad8" font-family="Arial, Helvetica, sans-serif" font-size="23">From product idea to working software.</text>
+  <rect x="57" y="218" width="470" height="43" rx="21.5" fill="#79dfbf" fill-opacity=".10" stroke="#79dfbf" stroke-opacity=".24"/>
+  <text x="79" y="246" fill="#9becd2" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing=".3">FULL STACK  /  APPLIED AI  /  MOBILE</text>
+  <g fill="none" stroke="#79dfbf" stroke-width="2">
+    <rect x="942" y="64" width="214" height="157" rx="16" opacity=".18"/>
+    <rect x="885" y="103" width="214" height="157" rx="16" opacity=".30"/>
+    <rect x="829" y="141" width="214" height="116" rx="16" opacity=".65"/>
+    <path d="M880 177l-20 20 20 20M994 177l20 20-20 20M960 172l-25 51" stroke-width="4" opacity=".85" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
