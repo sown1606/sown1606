@@ -16,6 +16,8 @@ I build web and mobile products for international teams. My background spans **1
 
 My recent work connects AI models with application context, persistent memory, provider APIs and useful product workflows. I also build booking systems, mobile experiences and automation tools.
 
+I turn early ideas into practical AI workflows, including image generation, journal writing and contextual reply suggestions. I connect these capabilities to application logic, validation and human review. My [Idea to AI lab](./case-studies/idea-to-ai-workflows.md) includes a new content experiment and reusable workflow briefs.
+
 I work on practical AI safeguards: validating inputs and structured outputs, checking source references, requiring confirmation for booking actions and keeping generated proposals subject to human review. My data work includes Python workflows for large S3 image inventories, compressed CSV analysis and concurrent batch processing.
 
 ### Core tools
@@ -29,6 +31,8 @@ I work on practical AI safeguards: validating inputs and structured outputs, che
 
 **AI safety and reliability:** schema validation, evidence checks, untrusted context handling, user confirmation and provider refusal handling.
 
+**Generative AI and workflow automation:** image generation integration, contextual writing, reply suggestions, structured briefs and reviewable task outputs.
+
 ### Selected work
 
 | Project | What I worked on |
@@ -37,6 +41,7 @@ I work on practical AI safeguards: validating inputs and structured outputs, che
 | [Booking and voice](./case-studies/booking-and-voice.md) | Booking administration, staff workflows and AWS voice integrations |
 | [Browser test automation](./case-studies/test-automation.md) | Laravel test management, Selenium scenarios, result reporting and isolated regression checks |
 | [AI safeguards and data processing](./case-studies/ai-safety-and-data.md) | Booking constraints, validation of AI outputs and source references, and Python processing of S3 inventories |
+| [Idea to AI lab](./case-studies/idea-to-ai-workflows.md) | A new portfolio experiment connecting an idea brief, AI generated artwork, a writing sample and daily assistant workflow design |
 | [Duxlink Alexa Skill](https://github.com/sown1606/duxlink-alexa-skill) | Account linking, medication reminders, vitals collection and patient surveys |
 
 ### Public repositories
