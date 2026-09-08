@@ -5,7 +5,8 @@
 <p align="center">
   <strong>Senior Full Stack Engineer · Applied AI · Technical Leadership</strong><br />
   Ho Chi Minh City, Vietnam · International remote collaboration · US time zone overlap<br /><br />
-  <a href="https://www.linkedin.com/in/s%C6%A1n-ph%E1%BA%A1m-30b433121/">LinkedIn</a> ·
+  <a href="https://knjght.com/">Website and services</a> ·
+  <a href="https://www.linkedin.com/in/knjght/">LinkedIn</a> ·
   <a href="./case-studies/applied-ai-travel.md">AI travel</a> ·
   <a href="./case-studies/booking-and-voice.md">Booking and voice</a> ·
   <a href="./case-studies/test-automation.md">Test automation</a> ·
